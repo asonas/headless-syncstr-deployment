@@ -1,7 +1,7 @@
 services:
   syncstr:
     build:
-      context: https://github.com/asonas/syncstr.git#b652fa4fa7ee220f0f65e659394f69226a42f3ec:headless
+      context: https://github.com/asonas/syncstr.git#5869e4d7e3230abc830e28cc9dd1a192c859117f:headless
       dockerfile_inline: |
         FROM rust:1.99.0-bookworm AS build
         RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -rf /var/lib/apt/lists/*
